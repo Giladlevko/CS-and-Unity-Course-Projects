@@ -59,7 +59,6 @@
     <Compile Include="Assets\SourceFiles\Scripts\ThirdPersonController.cs" />
     <Compile Include="Assets\Scenes\scripts\YellowTeddy.cs" />
     <Compile Include="Assets\Scenes\scripts\TeddyBear.cs" />
-    <Compile Include="Assets\Tutorials\Styles\ApplyCustomThemeHelper.cs" />
     <Compile Include="Assets\SourceFiles\Scripts\UpdateCollectibleCount.cs" />
     <Compile Include="Assets\SourceFiles\Scripts\Pickup.cs" />
   </ItemGroup>
@@ -77,7 +76,6 @@
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD.shader" />
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Leading Characters.txt" />
-    <None Include="Assets\Tutorials\Settings\Styles_Dark_Large_Font.uss" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Properties.cginc" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc" />
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Following Characters.txt" />
@@ -85,7 +83,6 @@
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Mobile.shader" />
     <None Include="Assets\TextMesh Pro\Fonts\LiberationSans - OFL.txt" />
-    <None Include="Assets\Tutorials\Settings\Styles_Light_Large_Font.uss" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Sprite.shader" />
   </ItemGroup>

@@ -22,3 +22,13 @@ desktop.ini
 [Bb]uild/
 [Bb]uilds/
 [Rr]ecordings/
+.vscode/
+.gradle/
+*.csproj
+*.sln
+*.slnx
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db

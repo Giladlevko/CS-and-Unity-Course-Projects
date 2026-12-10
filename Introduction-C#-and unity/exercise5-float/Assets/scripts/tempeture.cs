@@ -26,15 +26,20 @@ public class tempeture : MonoBehaviour
         print("original Celsius: "+cel);
         double fer = cel_to_fer(cel);
         print("converted to fer: " + fer);
-        print("back to cel: " + fer_to_cel(fer));
+        double converted = fer_to_cel(fer);
+        print("back to cel: " + converted);
+        return converted;
+
     }
 
-    double cel_to_fer_to_cel(double fer)
+    double fer_to_cel_to_fer(double fer)
     {
         print("original fer: " + fer);
         double cel = fer_to_cel(fer);
         print("converted to cel: " + cel);
-        print("back to cel: " + cel_to_fer(fer));
+        double converted = cel_to_fer(fer);
+        print("back to fer: " + converted);
+        return converted;
     }
 
 }
