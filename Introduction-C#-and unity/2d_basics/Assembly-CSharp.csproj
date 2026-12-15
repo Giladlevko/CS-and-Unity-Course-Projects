@@ -59,6 +59,7 @@
     <Compile Include="Assets\SourceFiles\Scripts\ThirdPersonController.cs" />
     <Compile Include="Assets\Scenes\scripts\YellowTeddy.cs" />
     <Compile Include="Assets\Scenes\scripts\TeddyBear.cs" />
+    <Compile Include="Assets\Scenes\scripts\mover.cs" />
     <Compile Include="Assets\SourceFiles\Scripts\UpdateCollectibleCount.cs" />
     <Compile Include="Assets\SourceFiles\Scripts\Pickup.cs" />
   </ItemGroup>
