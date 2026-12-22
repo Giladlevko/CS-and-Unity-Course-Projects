@@ -1,0 +1,36 @@
+﻿using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+/// <summary>
+/// An explosion
+/// </summary>
+public class Explosion : MonoBehaviour
+{
+    // cached for efficiency
+    Animator anim;
+    public event System.Action finished;
+
+    /// <summary>
+    /// Start is called once before the first execution of Update after the 
+    /// MonoBehaviour is created
+    /// </summary>
+    void Start()
+    {
+        anim = GetComponent<Animator>();
+    }
+        
+    /// <summary>
+    /// Update is called once per frame
+    /// </summary>
+    void Update()
+    {
+        // destroy the game object if the explosion has finished its animation
+        if (anim.GetCurrentAnimatorStateInfo(0).normalizedTime >= 1)
+        {
+            finished?.Invoke();
+            anim.StopPlayback();
+            Destroy(gameObject);
+        }
+    }
+}
