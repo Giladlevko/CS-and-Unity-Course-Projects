@@ -312,12 +312,12 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 519420028}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2fedaef3feb266e429d146e2eb184073, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeddySpawner
-  duration: 1
+  duration: 2
   teddy_prefab: {fileID: 715140282838900663, guid: 84993f80ab2d21041afa8adf416a1d28, type: 3}
   sprites:
   - {fileID: -6226728968204370266, guid: 96dad9741eb0c984fbc3110e5fa64f7e, type: 3}
@@ -330,12 +330,12 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 519420028}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0c2ad6eaae912054c990e4e97cb1a581, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeddyExploder
-  explode_dur: 1
+  explode_dur: 2
   explosion_prefab: {fileID: 1420085435829034, guid: 8c5ad7af50d1bff47ad96f4c90c56ea1, type: 3}
 --- !u!1001 &1070201938270100280
 PrefabInstance:
@@ -392,6 +392,14 @@ PrefabInstance:
     - target: {fileID: 715140282838900663, guid: 84993f80ab2d21041afa8adf416a1d28, type: 3}
       propertyPath: m_TagString
       value: Explosive
+      objectReference: {fileID: 0}
+    - target: {fileID: 4682553172294345905, guid: 84993f80ab2d21041afa8adf416a1d28, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5881502607250139983, guid: 84993f80ab2d21041afa8adf416a1d28, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

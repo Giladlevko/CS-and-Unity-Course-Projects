@@ -27,25 +27,16 @@ public class TeddyExploder : MonoBehaviour
         explode_teddy();
         explode_timer.start();
     }
-    GameObject current_teddy = null;
     void explode_teddy()
     {
-        current_teddy = GameObject.FindWithTag("Explosive");
-        if (current_teddy != null)
+        GameObject teddy = GameObject.FindWithTag("Explosive");
+        if (teddy != null)
         {
-            GameObject explosion_object = Instantiate(explosion_prefab,current_teddy.transform);
-            //explosion_object.transform.position = current_teddy.transform.position;
-            Explosion explosion = explosion_object.GetComponent<Explosion>();
-            explosion.finished += on_explode;
+            teddy.tag = "Untagged";
             
+            GameObject explosion_object = Instantiate(explosion_prefab);
+            explosion_object.transform.position = teddy.transform.position;
+            Destroy(teddy);
         }
-    }
-    void on_explode()
-    {
-        if(current_teddy != null)
-        {
-            Destroy(current_teddy);
-        }
-        
     }
 }
