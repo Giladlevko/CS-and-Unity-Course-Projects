@@ -56,7 +56,10 @@ public class screenUtils
 
     private static void CheckScreenSizeChanged()
     {
-
+        if(screen_height != Screen.height || screen_width != Screen.width)
+        {
+            Initialize();
+        }
     }
 
     public static void Initialize()
