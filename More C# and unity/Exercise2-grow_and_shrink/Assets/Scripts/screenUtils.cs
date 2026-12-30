@@ -80,6 +80,35 @@ public class screenUtils
         screen_top = upper_right_world.y;
     }
 
+    static float clampf(float value, float min, float max)
+    {
+        if (value < min)
+        {
+            value = min;
+        }
+        else if (value > max)
+        {
+            value = max;
+        }
+        return value;
+    }
+
+    public static Vector2 in_screen_pos(Vector2 pos,float vert_offset = 0,float hor_offset = 0)
+    {
+        pos.y = clampf(
+            pos.y,
+            ScreenBottom + vert_offset,
+            ScreenTop - vert_offset
+            );
+        pos.x = clampf(
+            pos.x,
+            ScreenLeft + hor_offset,
+            ScreenRight - hor_offset
+            );
+        return pos;
+    }
+
+
     #endregion
 
 

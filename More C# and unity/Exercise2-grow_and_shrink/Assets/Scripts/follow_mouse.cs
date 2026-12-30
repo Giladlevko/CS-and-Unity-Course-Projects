@@ -7,6 +7,8 @@ public class follow_mouse : MonoBehaviour
     float coli_half_width;
     float coli_half_height;
 
+    public bool follow_enabled = true;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -18,7 +20,7 @@ public class follow_mouse : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Mouse.current.leftButton.isPressed)
+        if (Mouse.current.leftButton.isPressed && follow_enabled)
         {
             follow_mouse_within_screen();
         }
@@ -39,24 +41,30 @@ public class follow_mouse : MonoBehaviour
         return value;
     }
 
-    void follow_mouse_within_screen() 
+    public void follow_mouse_within_screen() 
     {
         Vector2 mouse_pos = Mouse.current.position.ReadValue();
         mouse_pos = Camera.main.ScreenToWorldPoint(mouse_pos);
 
-        mouse_pos.y = clampf(
-            mouse_pos.y,
-            screenUtils.ScreenBottom + coli_half_height,
-            screenUtils.ScreenTop - coli_half_height
-            );
-        mouse_pos.x = clampf(
-            mouse_pos.x,
-            screenUtils.ScreenLeft + coli_half_width,
-            screenUtils.ScreenRight - coli_half_width
-            );
+        mouse_pos = in_screen_pos(mouse_pos);
 
         transform.position = mouse_pos;
     }
 
+
+    Vector2 in_screen_pos(Vector2 pos)
+    {
+        pos.y = clampf(
+            pos.y,
+            screenUtils.ScreenBottom + coli_half_height,
+            screenUtils.ScreenTop - coli_half_height
+            );
+        pos.x = clampf(
+            pos.x,
+            screenUtils.ScreenLeft + coli_half_width,
+            screenUtils.ScreenRight - coli_half_width
+            );
+        return pos;
+    }
 
 }

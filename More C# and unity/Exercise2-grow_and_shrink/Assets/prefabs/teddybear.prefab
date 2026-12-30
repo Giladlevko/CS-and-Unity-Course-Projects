@@ -13,11 +13,12 @@ GameObject:
   - component: {fileID: 4134862596247597178}
   - component: {fileID: 4682553172294345905}
   - component: {fileID: 4433173185405618747}
+  - component: {fileID: 6789973142998241729}
   - component: {fileID: 5881502607250139983}
   - component: {fileID: 7607295819219440431}
   m_Layer: 0
   m_Name: teddybear
-  m_TagString: Untagged
+  m_TagString: Teddy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -128,11 +129,24 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 715140282838900663}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f6033694919709748a26851200b2e057, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::follow_mouse
+  follow_enabled: 1
+--- !u!114 &6789973142998241729
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 715140282838900663}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b90f8375d710e247b8568f69bb4d254, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::movement_handler
 --- !u!61 &5881502607250139983
 BoxCollider2D:
   m_ObjectHideFlags: 0

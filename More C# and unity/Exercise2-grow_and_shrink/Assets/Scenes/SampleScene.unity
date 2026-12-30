@@ -134,6 +134,7 @@ GameObject:
   - component: {fileID: 519420033}
   - component: {fileID: 519420034}
   - component: {fileID: 519420035}
+  - component: {fileID: 519420036}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -337,6 +338,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TeddyExploder
   explode_dur: 2
   explosion_prefab: {fileID: 1420085435829034, guid: 8c5ad7af50d1bff47ad96f4c90c56ea1, type: 3}
+--- !u!114 &519420036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 466a73d78c5e06040a748bc0d95b8dc9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::mouse_processing
+  teddy_prefab: {fileID: 715140282838900663, guid: 84993f80ab2d21041afa8adf416a1d28, type: 3}
+  explosion_prefab: {fileID: 1420085435829034, guid: 8c5ad7af50d1bff47ad96f4c90c56ea1, type: 3}
 --- !u!1001 &1070201938270100280
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -391,7 +406,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 715140282838900663, guid: 84993f80ab2d21041afa8adf416a1d28, type: 3}
       propertyPath: m_TagString
-      value: Explosive
+      value: Teddy
       objectReference: {fileID: 0}
     - target: {fileID: 4682553172294345905, guid: 84993f80ab2d21041afa8adf416a1d28, type: 3}
       propertyPath: m_Enabled
